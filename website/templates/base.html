@@ -1,0 +1,37 @@
+<!-- Ginger templating -->
+ <!-- For repetitive tasks, like the navigation
+ Have 1 html file where all repetitive tasks are implemented -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %}{% endblock %}</title>
+    <link rel="stylesheet" href="{% static 'style/main.css' %}">
+    <link rel="stylesheet" href="{% static 'style/bootstrap/css/bootstrap.css' %}">
+</head>
+<body>
+    <nav>
+        <ul>
+            <li><a href="{% url 'index' %}">Home</a></li>
+            <li><a href="{% url 'about' %}">About</a></li>
+            <li><a href="{% url 'contact' %}l">Contact</a></li>
+            <li><a href="{% url 'gallery' %}">Gallery</a></li>
+        </ul>
+        <!--    <ol>-->
+        <!--        <li>Tomato</li>-->
+        <!--        <li>Oranges</li>-->
+        <!--        <li>Pineapple</li>-->
+        <!--        <li>Banana</li>-->
+        <!--    </ol>-->
+    
+    </nav>
+    {% block content %}{% endblock %}
+    <footer>
+        <p>&copy Nairobi Hospital.All rights reserved.</p>
+    </footer>
+    <script src="../../static/style/bootstrap/js/bootstrap.bundle.js"></script>
+    
+</body>
+</html>
